@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 26
+  },
+  "configurePresets": [
+    {
+      "name": "x64-driver",
+      "displayName": "Build Windows Driver (x64)",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "WDK_ROOT": "C:/Program Files (x86)/Windows Kits/10"
+      }
+    }
+  ]
+}
